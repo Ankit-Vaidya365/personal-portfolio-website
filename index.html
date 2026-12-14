@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ankit Vaidya Portfolio</title>
+  <meta name="description"
+    content="Portfolio of Ankit Vaidya, ethical hacker, full-stack developer and AI enthusiast from Lalitpur, Nepal.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#home" aria-label="Ankit Vaidya, home">AV<span>/</span></a>
+      <nav class="nav" aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#record">Record</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <img class="portrait" src="images/ankit.jpeg" width="720" height="817"
+            alt="Portrait of Ankit Vaidya in a light pink blazer and white shirt">
+          <p class="eyebrow">Imadol, Lalitpur · Nepal</p>
+          <h1>Ankit Vaidya</h1>
+          <p class="roles" aria-live="polite"><span id="role">Ethical Hacker</span><span class="caret"
+              aria-hidden="true"></span></p>
+          <p class="lede">Cybersecurity enthusiast with a growing foundation in ethical hacking, network security and
+            full-stack web development, and a keen interest in AI.</p>
+          <div class="actions">
+            <a class="btn primary" href="#contact">Get in touch</a>
+            <a class="btn" href="#record">See my record</a>
+          </div>
+          <dl class="facts">
+            <div>
+              <dt>Studying</dt>
+              <dd>BIT, 2025 to 2029</dd>
+            </div>
+            <div>
+              <dt>Won</dt>
+              <dd>MIT CTF, 2026</dd>
+            </div>
+            <div>
+              <dt>Looking for</dt>
+              <dd>Cybersecurity or IT role</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="term" id="terminal">
+          <div class="term-bar">
+            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="term-title">ankit@portfolio: ~</span>
+          </div>
+          <div class="term-body" id="termOut" role="log" aria-live="polite"></div>
+          <div class="chips" id="termChips" aria-label="Quick commands"></div>
+          <form class="term-form" id="termForm" autocomplete="off">
+            <label for="termIn" class="prompt">ankit@portfolio:~$</label>
+            <input id="termIn" name="cmd" type="text" spellcheck="false" autocapitalize="off" autocomplete="off"
+              placeholder="type help">
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="about">
+      <div class="wrap two">
+        <h2>About</h2>
+        <div class="prose">
+          <p>I am a creative problem-solver who enjoys taking systems apart to understand how they work, then building
+            them back better. My base is ethical hacking and network security, and I build full websites from the front
+            end to the back end.</p>
+          <p>I learn quickly, bring fresh perspectives and work well in a team.</p>
+          <div class="objective">
+            <h3>Objective</h3>
+            <p>Seeking a cybersecurity or IT position where I can apply my ethical hacking and full-stack development
+              skills in a real-world environment, committed to continuous learning and contributing meaningfully to the
+              team from day one.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block alt" id="record">
+      <div class="wrap">
+        <h2>Record</h2>
+        <div class="cards">
+          <article class="card">
+            <p class="tag">Achievement · 2026</p>
+            <h3>MIT CTF Winner</h3>
+            <p class="where">Model Institute of Technology</p>
+            <p>Won the capture-the-flag competition hosted at my university.</p>
+          </article>
+          <article class="card">
+            <p class="tag">Experience · 2026</p>
+            <h3>Web Development Workshop</h3>
+            <p class="where">Model Institute of Technology</p>
+            <p>Built a fully working website from frontend to backend using HTML, CSS and JavaScript.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="skills">
+      <div class="wrap">
+        <h2>Skills</h2>
+        <div class="tabs" id="skillTabs" role="tablist" aria-label="Skill categories"></div>
+        <ul class="skill-list" id="skillList"></ul>
+      </div>
+    </section>
+
+    <section class="block alt" id="education">
+      <div class="wrap two">
+        <h2>Education</h2>
+        <ol class="timeline">
+          <li>
+            <p class="when">2025 to 2029</p>
+            <h3>Bachelor in Information Technology</h3>
+            <p>Model Institute of Technology, Kathmandu</p>
+          </li>
+          <li>
+            <p class="when">+2</p>
+            <h3>Science</h3>
+            <p>Global School of Science, Mid-Baneshwor</p>
+          </li>
+          <li>
+            <p class="when">School level</p>
+            <h3>Little Angel's School</h3>
+            <p>Hattiban</p>
+          </li>
+        </ol>
+      </div>
+      <div class="wrap langs">
+        <h3>Languages</h3>
+        <ul>
+          <li>English <span>Fluent</span></li>
+          <li>Nepali <span>Fluent</span></li>
+          <li>Hindi <span>Fluent</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="contact">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <p class="contact-lede">Open to cybersecurity and IT opportunities. The fastest way to reach me is email.</p>
+        <ul class="contact-list">
+          <li>
+            <span class="k">Email</span>
+            <span class="v" id="emailText">vaidyaankit635@gmail.com</span>
+            <button class="copy" type="button" data-copy="vaidyaankit635@gmail.com">Copy</button>
+          </li>
+          <li>
+            <span class="k">Phone</span>
+            <span class="v" id="phoneText">+977-9740287670</span>
+            <button class="copy" type="button" data-copy="+977-9740287670">Copy</button>
+          </li>
+          <li>
+            <span class="k">LinkedIn</span>
+            <a class="v" href="https://linkedin.com/in/ankit-vaidya-42bbab3b6" target="_blank"
+              rel="noopener">linkedin.com/in/ankit-vaidya-42bbab3b6</a>
+            <button class="copy" type="button" data-copy="https://linkedin.com/in/ankit-vaidya-42bbab3b6">Copy</button>
+          </li>
+          <li>
+            <span class="k">Location</span>
+            <span class="v">Imadol, Lalitpur, Nepal</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-inner">
+      <span>© 2026 Ankit Vaidya</span>
+      <a href="#home">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
