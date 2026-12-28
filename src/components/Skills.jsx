@@ -1,25 +1,25 @@
-import { useState } from "react";
 import { SKILLS } from "../data/content.js";
+import SkillIcon from "./SkillIcon.jsx";
 
 export default function Skills() {
-  const [active, setActive] = useState("All");
-  const shown = SKILLS.filter((g) => active === "All" || g.cat === active);
-
   return (
-    <section className="block" id="skills">
+    <section className="band" id="skills">
       <div className="wrap">
-        <h2>Skills</h2>
-        <div className="tabs" role="tablist" aria-label="Skill categories">
-          {["All", ...SKILLS.map((g) => g.cat)].map((name) => (
-            <button key={name} type="button" role="tab" aria-selected={name === active}
-              onClick={() => setActive(name)}>{name}</button>
+        <header className="head" data-reveal>
+          <h2>Skills</h2>
+          <p>What I work with</p>
+        </header>
+        <div className="skills">
+          {SKILLS.map((g, i) => (
+            <article className="glass skill" key={g.cat} data-reveal style={{ "--i": i }}>
+              <h3><span className="tile"><SkillIcon name={g.cat} /></span>{g.cat}</h3>
+              <ul className="tags">
+                {g.items.map((item, j) => <li key={item} style={{ "--j": j }}><SkillIcon name={item} />{item}</li>)}
+              </ul>
+              {g.proof && <a className="proof" href="#record">{g.proof}</a>}
+            </article>
           ))}
         </div>
-        <ul className="skill-list">
-          {shown.flatMap((g) => g.items.map((item) => (
-            <li key={item}><small>{g.cat}</small>{item}</li>
-          )))}
-        </ul>
       </div>
     </section>
   );

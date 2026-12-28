@@ -6,12 +6,18 @@ import Skills from "./components/Skills.jsx";
 import Education from "./components/Education.jsx";
 import Contact from "./components/Contact.jsx";
 import Footer from "./components/Footer.jsx";
+import useReveal from "./useReveal.js";
+import useSpotlight from "./useSpotlight.js";
 
 export default function App() {
+  useReveal();
+  useSpotlight();
+
   return (
     <>
+      <a className="skip" href="#main">Skip to content</a>
       <Header />
-      <main>
+      <main id="main" tabIndex={-1}>
         <Hero />
         <About />
         <Record />

@@ -1,5 +1,5 @@
 import RoleTyper from "./RoleTyper.jsx";
-import Terminal from "./Terminal.jsx";
+import SkillIcon from "./SkillIcon.jsx";
 import { FACTS } from "../data/content.js";
 
 export default function Hero() {
@@ -7,9 +7,7 @@ export default function Hero() {
     <section className="hero" id="home">
       <div className="wrap hero-grid">
         <div className="hero-copy">
-          <img className="portrait" src="/image/ankit.jpeg" width="1080" height="1226"
-            alt="Portrait of Ankit Vaidya in a light pink blazer and white shirt" />
-          <p className="eyebrow">Imadol, Lalitpur · Nepal</p>
+          <p className="status">Open to cybersecurity and IT roles</p>
           <h1>Ankit Vaidya</h1>
           <RoleTyper />
           <p className="lede">Cybersecurity enthusiast with a growing foundation in ethical hacking, network security and full-stack web development, and a keen interest in AI.</p>
@@ -19,11 +17,18 @@ export default function Hero() {
           </div>
           <dl className="facts">
             {FACTS.map(([term, detail]) => (
-              <div key={term}><dt>{term}</dt><dd>{detail}</dd></div>
+              <div className="glass" key={term}><dt>{term}</dt><dd>{detail}</dd></div>
             ))}
           </dl>
         </div>
-        <Terminal />
+        <div className="visual">
+          <div className="frame">
+            <img className="portrait" src="/image/ankit.jpeg" width="1080" height="1226" fetchPriority="high"
+              alt="Portrait of Ankit Vaidya in a light pink blazer and white shirt" />
+          </div>
+          <p className="badge top-badge" aria-hidden="true"><SkillIcon name="Leadership" />CTF winner 2026</p>
+          <p className="badge low-badge" aria-hidden="true"><SkillIcon name="Kali Linux" />Kali Linux</p>
+        </div>
       </div>
     </section>
   );
